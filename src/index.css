@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bloom-bg: #eefcf4;
+  --color-bloom-dark: #0f4c3a;
+  --color-bloom-primary: #139b68;
+  --color-bloom-card: #25d366;
+}
+
+body {
+  background-color: var(--color-bloom-bg);
+  color: var(--color-bloom-dark);
+}
